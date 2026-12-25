@@ -1,0 +1,25 @@
+{
+  "name": "server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js && npm run test:catalyst",
+    "test:catalyst": "TEST_DB=catalyst node --test test/api.test.js test/engine.test.js",
+    "schema": "node scripts/schema.js",
+    "import:stores": "node scripts/import-stores.js",
+    "reset": "node -e \"require('fs').rmSync('data/dev-db.json',{force:true});console.log('Local database cleared')\""
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "express": "^4.21.0",
+    "json-logic-js": "^2.0.5",
+    "zcatalyst-sdk-node": "^3.4.0"
+  }
+}

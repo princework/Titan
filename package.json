@@ -1,0 +1,22 @@
+{
+  "name": "titan-slm",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"npm run dev -w server\" \"npm run dev -w client\"",
+    "test": "npm test -w server",
+    "build": "npm run build -w client",
+    "build:appsail": "npm run build && node scripts/build-appsail.js",
+    "typecheck": "npm run typecheck -w client",
+    "import:stores": "npm run import:stores -w server --",
+    "reset": "npm run reset -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "prettier": "^3.10.3"
+  }
+}

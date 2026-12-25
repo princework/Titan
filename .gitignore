@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+server/data/*
+!server/data/.gitkeep
+*.csv
+build/
+.DS_Store
+.catalystrc
+*.log
+*.xlsx
+*.xls

@@ -1,0 +1,35 @@
+/* Brand tokens. When Titan shares its brand guide, change only this file. */
+:root {
+  --navy: #0e2038;
+  --navy-2: #1a3150;
+  --navy-line: #2b4364;
+  --blue: #1d5796;
+  --blue-deep: #143f70;
+  --blue-soft: #e8eff7;
+  --sky: #a9c8ea;
+  --gold: #b8863b;
+  --gold-deep: #83590f;
+  --gold-soft: #f6eddc;
+  --bg: #f7f5f0;
+  --card: #fff;
+  --line: #e8e3d8;
+  --line-strong: #c9c2b3;
+  --track: #efebe2;
+  --text: #17212e;
+  --muted: #5d6470;
+  --ok: #22704a;
+  --ok-bg: #e4f2ea;
+  --warn: #845300;
+  --warn-bg: #fdf0cf;
+  --bad: #a5281d;
+  --bad-bg: #fbe7e4;
+  /* Store categories on the map */
+  --cat-jewellery: #b8863b;
+  --cat-watches: #1d5796;
+  --cat-eyewear: #1b7f77;
+  --cat-sarees: #9c3f6d;
+  --font: 'Instrument Sans Variable', 'Segoe UI', sans-serif;
+  --r: 14px;
+  --r-sm: 9px;
+  --shadow: 0 1px 2px rgb(23 33 46 / 0.04), 0 6px 20px -12px rgb(23 33 46 / 0.14);
+}
