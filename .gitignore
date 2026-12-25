@@ -12,3 +12,6 @@ build/
 *.log
 *.xlsx
 *.xls
+# Client material stays local: the GitHub repository is public
+CLAUDE.md
+docs/
